@@ -1,0 +1,10 @@
+version: 2
+
+models:
+    - name: bronze_date  #must match the file name of the model --including case sensetive
+      config:
+        materialized: view
+
+    - name: bronze_product  #must match the file name of the model --including case sensetive
+      config:
+        materialized: view
