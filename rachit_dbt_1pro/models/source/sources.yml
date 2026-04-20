@@ -11,4 +11,5 @@ sources:
       - name: dim_customer
       - name: dim_product
       - name: dim_store
+      - name: items_rachit
       
