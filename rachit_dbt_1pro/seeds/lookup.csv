@@ -1,0 +1,5 @@
+customer_id,customer_name,email,city,gross_amount
+1,Rahul Sharma,rahul.sharma@gmail.com,Indore,1200.50
+2,Priya Verma,priya.verma@gmail.com,Bhopal,850.00
+3,Amit Jain,amit.jain@gmail.com,Mumbai,2300.75
+4,Neha Gupta,neha.gupta@gmail.com,Delhi,0.00
